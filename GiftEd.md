@@ -1,1 +1,1 @@
-Welcome to the gifted wiki!
+Welcome to the LDSO wiki of GiftEd!
