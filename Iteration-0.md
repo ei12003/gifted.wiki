@@ -199,14 +199,13 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 _Frameworks_/Liguagens escolhidas para _Front-End Development_:
 * HTML
 * CSS
-* SCSS
 * JavaScript
 * Bootstrap
-* AngularJS
+* Smarty
 
 _Frameworks_/Liguagens escolhidas para _Back-End Development_:
-* Ruby
-* Rails (Gems: Doorkeeper, Devise)
+* PHP
+* SQLite
 
 Plataforma escolhida para o _hosting_ da aplicação web:
 * Heroku
