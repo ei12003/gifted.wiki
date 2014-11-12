@@ -1,1 +1,0 @@
-Welcome to the LDSO wiki of GiftEd!
