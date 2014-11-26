@@ -50,16 +50,16 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 
 **US02 -** Como visitante, quero poder entrar em sessão.
 * **2.1)** No caso de não estar registado, efectuar os passos 1.1 a 1.3;
-* **2.2)** Clicar no botão "Iniciar Sessão"; é apresentado um formulário de início de sessão;
-* **2.3)** Preencher o formulário de início de sessão com os campos pedidos (username ou email e password);
-* **2.4)** Clicar no botão "Submeter"; se se verificar um erro com os campos inseridos para início de sessão, é apresentada uma mensagem com essa indicação; se o início de sessão for feito com sucesso, é apresentada uma mensagem com essa indicação.
+* **2.2)** Clicar no botão "Log In"; é apresentado um formulário de início de sessão;
+* **2.3)** Preencher o formulário de início de sessão com os campos pedidos (username e password);
+* **2.4)** Clicar no botão "Log In"; se se verificar um erro com os campos inseridos para início de sessão, é apresentada uma mensagem com essa indicação; se o início de sessão for feito com sucesso, é apresentada uma mensagem com essa indicação.
 
 **US03 -** Como utilizador, quero poder sair de sessão.
 * **3.1)** No caso de não ter a sessão iniciada, efectuar os passos 2.1 a 2.3;
-* **3.2)** No caso de ter a sessão iniciada, clicar no botão "Sair"; é apresentada a página inicial de início de sessão/registo.
+* **3.2)** No caso de ter a sessão iniciada, clicar no botão com o username; é apresentado um dropdown: clicar no botão "Logout".
 
 **US04 -** Como utilizador, quero poder visualizar as turmas onde estou inscrito.
-* **4.1)** Clicar no botão "Turmas"; é aberta uma nova página que apresenta a lista de turmas do utilizador.
+* **4.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do utilizador.
 
 **US05 -** Como professor, quero poder apagar uma das minhas turmas.
 * **5.1)** Clicar no botão "Turmas"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
@@ -105,7 +105,7 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **12.4)** Introduzir o nome do conjunto e clicar no botão "Submeter"; é apresentada uma mensagem de confirmação ou falha da criação do conjunto de exercícios.
 
 **US13 -** Como aluno, quero poder visualizar o meu perfil.
-* **13.1)** Clicar no seu nome ou avatar; é aberta uma nova página que apresenta o seu perfil.
+* **13.1)** Clicar no seu nome ou avatar; é aberta um dropdown com um botão "Edit Profile".
 
 **US14 -** Como aluno, quero poder visualizar o perfil de outro aluno.
 * **14.1)** Clicar no nome ou avatar de um aluno; é aberta uma nova página que apresenta o perfil desse aluno.
