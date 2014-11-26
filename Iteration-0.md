@@ -105,7 +105,7 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **12.4)** Introduzir o nome do conjunto e clicar no botão "Submeter"; é apresentada uma mensagem de confirmação ou falha da criação do conjunto de exercícios.
 
 **US13 -** Como aluno, quero poder visualizar o meu perfil.
-* **13.1)** Clicar no seu nome ou avatar; é aberta um dropdown com um botão "Edit Profile".
+* **13.1)** Clicar no seu nome ou avatar; é aberto um dropdown com um botão "Edit Profile". Clicar.
 
 **US14 -** Como aluno, quero poder visualizar o perfil de outro aluno.
 * **14.1)** Clicar no nome ou avatar de um aluno; é aberta uma nova página que apresenta o perfil desse aluno.
