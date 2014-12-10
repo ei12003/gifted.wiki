@@ -55,29 +55,30 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 
 **US03 -** Como utilizador com sessão iniciada, quero poder sair de sessão.
 * **3.1)** Clicar no botão com o username; é apresentado um dropdown: clicar no botão "Logout".
+* **3.2)** É retornado para a página inicial.
 
 **US04 -** Como utilizador, quero poder visualizar as turmas onde estou inscrito.
 * **4.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do utilizador.
 
 **US05 -** Como professor, quero poder apagar uma das minhas turmas.
-* **5.1)** Clicar no botão "Turmas"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
+* **5.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
 * **5.2)** Clicar no botão "Apagar"; a turma é eliminada da lista de turmas se for eliminada com sucesso.
 
 **US06 -** Como utilizador, quero poder visualizar a tabela classificativa dos alunos de uma turma.
-* **6.1)** Clicar no botão "Turmas"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
+* **6.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
 * **6.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma;
 * **6.3)** Clicar no botão "Tabela de Classificações"; é apresentada a tabela de classificações da turma.
 
-**US07 -** Como professor, quero poder visualizar a tabela classificativa das minhas turmas.
-* **7.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor, um conjunto de opções e as classificações respectivas;
+**US07 -** Como utilizador registado como professor e sessão iniciada, quero poder visualizar a tabela de pontuações das minhas turmas.
+* **7.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor, um conjunto de opções: 'Create Class','Delete Class','Add Student'; e as pontuações respectivas;
 
 **US08 -** Como professor, quero poder criar uma turma.
-* **8.1)** Clicar no botão "Turmas"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
-* **8.2)** Clicar na opção "Criar Turma"; aparece um campo para introduzir o nome da turma e um botão para confirmar ou cancelar a criação da turma;
-* **8.3)** Introduzir o nome da turma, e clicar no botão "Criar Turma"; no caso de se querer cancelar a criação da turma, clicar em "Cancelar"; é apresentada uma mensagem de confirmação ou falha da criação da turma.
+* **8.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
+* **8.2)** Clicar na opção "Create Class"; aparece um campo para introduzir o nome da turma e um botão para confirmar ou cancelar a criação da turma;
+* **8.3)** Introduzir o nome da turma, e clicar no botão "Create Class"; no caso de se querer cancelar a criação da turma, clicar em "Cancelar"; é apresentada uma mensagem de confirmação ou falha da criação da turma.
 
 **US09 -** Como professor, quero poder adicionar um aluno para uma turma.
-* **9.1)** Clicar no botão "Turmas"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
+* **9.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
 * **9.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma.
 * **9.3)** Clicar no botão "Adicionar Aluno"; é apresentada uma caixa de texto para submeter o email ou nome do aluno que quer adicionar; é apresentada uma mensagem de confirmação ou falha da adição do aluno à turma.
 
@@ -101,8 +102,8 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **12.3)** Clicar no botão "Criar Conjunto de Exercícios"; é apresentado um campo para inserir o nome do conjunto de exercícios;
 * **12.4)** Introduzir o nome do conjunto e clicar no botão "Submeter"; é apresentada uma mensagem de confirmação ou falha da criação do conjunto de exercícios.
 
-**US13 -** Como aluno, quero poder visualizar o meu perfil.
-* **13.1)** Clicar no seu nome ou avatar; é aberto um dropdown com um botão "Edit Profile". Clicar.
+**US13 -** Como utilizador registado como aluno e com sessão iniciada, quero poder visualizar o meu perfil.
+* **13.1)** Clicar no seu nome ou avatar; é aberto um dropdown com um botão "Edit Profile". Clicar e será redirecionado para a página de perfil.
 
 **US14 -** Como aluno, quero poder visualizar o perfil de outro aluno.
 * **14.1)** Clicar no nome ou avatar de um aluno; é aberta uma nova página que apresenta o perfil desse aluno.
@@ -149,16 +150,16 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **22.1)** Clicar no nome ou avatar do aluno para ir para o seu perfil; é aberta uma nova página que apresenta o perfil do aluno, onde se encontra o seu histório de eventos.
 
 **US23 -** Como professor, quero poder remover um aluno de uma turma minha.
-* **23.1)** Clicar no botão "Turmas"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
+* **23.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
 * **23.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma.
 * **23.3)** Escolher aluno para remover da turma da lista de alunos dada;
 * **23.4)** Clicar no botão "Remover Aluno"; é apresentada uma mensagem de confirmação ou falha da remoção do aluno da turma.
 
 **US24 -** Como professor, quero poder ver as minhas turmas.
-* **24.1)** Clicar no botão "Turmas"; é aberta uma nova página que apresenta a lista de turmas do professor.
+* **24.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor.
 
 **US25 -** Como professor, quero ver os alunos de uma das minhas turmas.
-* **25.1)** Clicar no botão "Turmas"; é aberta uma nova página que apresenta a lista de turmas do professor.
+* **25.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor.
 * **25.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma.
 
 **US26 -** Como professor, quero poder criar um exercício.
