@@ -71,8 +71,7 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **6.3)** Clicar no botão "Tabela de Classificações"; é apresentada a tabela de classificações da turma.
 
 **US07 -** Como professor, quero poder visualizar a tabela classificativa das minhas turmas.
-* **7.1)** Clicar no botão "Turmas"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
-* **7.2)** Clicar no botão "Tabela de Classificações Geral"; é apresentada a tabela de classificações de todas as turmas do professor.
+* **7.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor, um conjunto de opções e as classificações respectivas;
 
 **US08 -** Como professor, quero poder criar uma turma.
 * **8.1)** Clicar no botão "Turmas"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
