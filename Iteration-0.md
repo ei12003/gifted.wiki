@@ -60,7 +60,7 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 **US04 -** Como utilizador, quero poder visualizar as turmas onde estou inscrito.
 * **4.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do utilizador.
 
-**US05 -** Como professor, quero poder apagar uma das minhas turmas.
+**US05 -** Como utilizador registado como professor e sessão iniciada, quero poder apagar uma das minhas turmas.
 * **5.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
 * **5.2)** Clicar no botão "Apagar"; a turma é eliminada da lista de turmas se for eliminada com sucesso.
 
@@ -69,34 +69,35 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **6.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma;
 * **6.3)** Clicar no botão "Tabela de Classificações"; é apresentada a tabela de classificações da turma.
 
-**US07 -** Como utilizador registado como professor e sessão iniciada, quero poder visualizar a tabela de pontuações das minhas turmas.
+**US07 -** Como utilizador registado Como utilizador registado como professor e sessão iniciada e sessão iniciada, quero poder visualizar a tabela de pontuações das minhas turmas.
 * **7.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor, um conjunto de opções: 'Create Class','Delete Class','Add Student'; e as pontuações respectivas;
 
-**US08 -** Como professor, quero poder criar uma turma.
+**US08 -** Como utilizador registado como professor e sessão iniciada, quero poder criar uma turma.
 * **8.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
 * **8.2)** Clicar na opção "Create Class"; aparece um campo para introduzir o nome da turma e um botão para confirmar ou cancelar a criação da turma;
-* **8.3)** Introduzir o nome da turma, e clicar no botão "Create Class"; no caso de se querer cancelar a criação da turma, clicar em "Cancelar"; é apresentada uma mensagem de confirmação ou falha da criação da turma.
+* **8.3)** Introduzir o nome da turma, e clicar no botão "Create Class"; no caso de se querer cancelar a criação da turma, clicar em "Cancel"; é apresentada uma mensagem de confirmação ou falha da criação da turma.
 
-**US09 -** Como professor, quero poder adicionar um aluno para uma turma.
+**US09 -** Como utilizador registado como professor e sessão iniciada, quero poder adicionar um aluno para uma turma.
 * **9.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
 * **9.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma.
-* **9.3)** Clicar no botão "Adicionar Aluno"; é apresentada uma caixa de texto para submeter o email ou nome do aluno que quer adicionar; é apresentada uma mensagem de confirmação ou falha da adição do aluno à turma.
+* **9.3)** É apresentada uma caixa de texto para submeter o email, nome ou id do aluno que quer adicionar;
+* **9.4)** Clicar no botão "Add Student"; é apresentada uma mensagem de confirmação ou falha da adição do aluno à turma.
 
-**US10 -** Como professor, quero poder adicionar exercícios à turma.
+**US10 -** Como utilizador registado como professor e sessão iniciada, quero poder adicionar exercícios à turma.
 * **10.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
 * **10.2)** Escolher os exercícios que quer adicionar à turma da lista de exercícios;
 * **10.3)** Clicar no botão "Adicionar a Turma"; é apresentada uma lista de turmas para a escolha de uma;
 * **10.4)** Escolher turma para adicionar exercícios da lista de turmas dada;
 * **10.5)** Clicar no botão "Submeter"; é apresentada uma mensagem de confirmação ou falha da adição dos exercícios.
 
-**US11 -** Como professor, quero poder dar pontos a um aluno.
+**US11 -** Como utilizador registado como professor e sessão iniciada, quero poder dar pontos a um aluno.
 * **11.1)** Efectuar os passos 6.1 a 6.3 ou 7.1 a 7.2;
 * **11.2)** Clicar no botão "Adicionar Pontos";
 * **11.3)** Introduzir o número de pontos que se quer atribuir ao aluno;
 * **11.4)** Escolher qual dos alunos se quer adicionar os pontos;
 * **11.5)** Clicar no botão "Submeter"; no caso de serem atribuídos com sucesso, os pontos são adicionados à tabela de classificações.
 
-**US12 -** Como professor, quero poder criar conjuntos de exercícios.
+**US12 -** Como utilizador registado como professor e sessão iniciada, quero poder criar conjuntos de exercícios.
 * **12.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
 * **12.2)** Escolher os exercícios que quer adicionar ao conjunto de exercícios;
 * **12.3)** Clicar no botão "Criar Conjunto de Exercícios"; é apresentado um campo para inserir o nome do conjunto de exercícios;
@@ -149,40 +150,40 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 **US22 -** Como aluno, quero poder visualizar o histórico dos meus eventos.
 * **22.1)** Clicar no nome ou avatar do aluno para ir para o seu perfil; é aberta uma nova página que apresenta o perfil do aluno, onde se encontra o seu histório de eventos.
 
-**US23 -** Como professor, quero poder remover um aluno de uma turma minha.
+**US23 -** Como utilizador registado como professor e sessão iniciada, quero poder remover um aluno de uma turma minha.
 * **23.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
 * **23.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma.
 * **23.3)** Escolher aluno para remover da turma da lista de alunos dada;
 * **23.4)** Clicar no botão "Remover Aluno"; é apresentada uma mensagem de confirmação ou falha da remoção do aluno da turma.
 
-**US24 -** Como professor, quero poder ver as minhas turmas.
+**US24 -** Como utilizador registado como professor e sessão iniciada, quero poder ver as minhas turmas.
 * **24.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor.
 
-**US25 -** Como professor, quero ver os alunos de uma das minhas turmas.
+**US25 -** Como utilizador registado como professor e sessão iniciada, quero ver os alunos de uma das minhas turmas.
 * **25.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor.
 * **25.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma.
 
-**US26 -** Como professor, quero poder criar um exercício.
+**US26 -** Como utilizador registado como professor e sessão iniciada, quero poder criar um exercício.
 * **26.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
 * **26.2)** Clicar no botão "Criar Exercício"; é aberta uma nova página para a criação de um exercício;
 * **26.3)** Preencher os campos pedidos e clicar no botão "Submeter"; é apresentada uma mensagem de confirmação ou falha da criação do exercício.
 
-**US27 -** Como professor, quero poder editar um exercício.
+**US27 -** Como utilizador registado como professor e sessão iniciada, quero poder editar um exercício.
 * **27.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
 * **27.2)** Escolher o exercício que quer editar da lista de exercícios;
 * **27.3)** Clicar no botão "Editar Exercício"; é aberta uma nova página para a edição de um exercício; só é possível editar um exercício de cada vez; no caso de o utilizador tentar editar mais do que um exercício de cada vez, é mostrada uma mensagem de erro;
 * **27.4)** Editar os campos pedidos e clicar no botão "Guardar"; é apresentada uma mensagem de confirmação ou falha da edição do exercício.
 
-**US28 -** Como professor, quero poder apagar um exercício.
+**US28 -** Como utilizador registado como professor e sessão iniciada, quero poder apagar um exercício.
 * **28.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
 * **28.2)** Escolher o(s) exercício(s) que quer apagar da lista de exercícios;
 * **28.3)** Clicar no botão "Apagar"; é apresentada uma mensagem de confirmação ou falha da eliminação do(s) exercício(s).
 
-**US29 -** Como professor, quero poder ver os conjuntos de exercícios.
+**US29 -** Como utilizador registado como professor e sessão iniciada, quero poder ver os conjuntos de exercícios.
 * **29.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
 * **29.2)** Clicar no botão "Ver Conjuntos de Exercícios"; é apresentada uma página com o conjunto de exercícios existente.
 
-**US30 -** Como professor, quero poder eliminar conjuntos de exercícios.
+**US30 -** Como utilizador registado como professor e sessão iniciada, quero poder eliminar conjuntos de exercícios.
 * **12.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
 * **12.3)** Clicar no botão "Ver Conjuntos de Exercícios";  é apresentada uma página com o conjunto de exercícios existente;
 * **28.2)** Escolher o(s) conjunto(s) de exercícios que se quer apagar da lista de conjuntos de exercícios;
