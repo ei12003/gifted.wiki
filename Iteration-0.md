@@ -48,15 +48,13 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **1.2)** Preencher o formulário de registo com os campos pedidos (username, nome, data de nascimento, sexo, email, password, confirmação de password);
 * **1.3)** Clicar no botão "Submeter"; se o username ou email inseridos já estiverem a ser utilizados ou a confirmação de password for inserida erradamente, é apresentada uma mensagem com essa indicação, e volta-se ao passo 1.2; no caso de o registo ser efectuado com sucesso é apresentada uma mensagem com essa indicação.
 
-**US02 -** Como visitante, quero poder entrar em sessão.
-* **2.1)** No caso de não estar registado, efectuar os passos 1.1 a 1.3;
-* **2.2)** Clicar no botão "Log In"; é apresentado um formulário de início de sessão;
-* **2.3)** Preencher o formulário de início de sessão com os campos pedidos (username e password);
-* **2.4)** Clicar no botão "Log In"; se se verificar um erro com os campos inseridos para início de sessão, é apresentada uma mensagem com essa indicação, se não é redirecionado para a página.
+**US02 -** Como visitante pré-registado, quero poder entrar em sessão.
+* **2.1)** Clicar no botão "Log In"; é apresentado um formulário de início de sessão;
+* **2.2)** Preencher o formulário de início de sessão com os campos pedidos (swoods7:5Qg94GkvS);
+* **2.3)** Clicar no botão "Log In"; se se verificar um erro com os campos inseridos para início de sessão, é apresentada uma mensagem com essa indicação, se não é redirecionado para a página.
 
-**US03 -** Como utilizador, quero poder sair de sessão.
-* **3.1)** No caso de não ter a sessão iniciada, efectuar os passos 2.1 a 2.3;
-* **3.2)** No caso de ter a sessão iniciada, clicar no botão com o username; é apresentado um dropdown: clicar no botão "Logout".
+**US03 -** Como utilizador com sessão iniciada, quero poder sair de sessão.
+* **3.1)** Clicar no botão com o username; é apresentado um dropdown: clicar no botão "Logout".
 
 **US04 -** Como utilizador, quero poder visualizar as turmas onde estou inscrito.
 * **4.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do utilizador.
