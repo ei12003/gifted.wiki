@@ -52,7 +52,7 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **2.1)** No caso de não estar registado, efectuar os passos 1.1 a 1.3;
 * **2.2)** Clicar no botão "Log In"; é apresentado um formulário de início de sessão;
 * **2.3)** Preencher o formulário de início de sessão com os campos pedidos (username e password);
-* **2.4)** Clicar no botão "Log In"; se se verificar um erro com os campos inseridos para início de sessão, é apresentada uma mensagem com essa indicação.
+* **2.4)** Clicar no botão "Log In"; se se verificar um erro com os campos inseridos para início de sessão, é apresentada uma mensagem com essa indicação, se não é redirecionado para a página.
 
 **US03 -** Como utilizador, quero poder sair de sessão.
 * **3.1)** No caso de não ter a sessão iniciada, efectuar os passos 2.1 a 2.3;
