@@ -68,13 +68,11 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 
 **US06 -** Como utilizador registado como aluno e sessão iniciada, quero poder visualizar a tabela classificativa dos alunos de uma turma.
 * **6.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
-* **6.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma;
-* **6.3)** Clicar no botão "Tabela de Classificações"; é apresentada a tabela de classificações da turma.
+* **6.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma e respectivas pontuações.
 
 **US07 -** Como utilizador registado como professor e sessão iniciada, quero poder visualizar a tabela classificativa dos alunos de uma turma.
 * **7.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
-* **7.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma;
-* **7.3)** Clicar no botão "Tabela de Classificações"; é apresentada a tabela de classificações da turma.
+* **7.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma e respectivas pontuações.
 
 **US08 -** Como utilizador registado como professor e sessão iniciada, quero poder criar uma turma.
 * **8.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
@@ -94,11 +92,11 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **10.4)** Clicar no botão "Create"; é apresentada uma mensagem de confirmação ou falha da adição dos exercícios.
 
 **US11 -** Como utilizador registado como professor e sessão iniciada, quero poder dar pontos a um aluno.
-* **11.1)** Efectuar os passos 6.1 a 6.3 ou 7.1 a 7.2;
-* **11.2)** Clicar no botão "Adicionar Pontos";
-* **11.3)** Introduzir o número de pontos que se quer atribuir ao aluno;
-* **11.4)** Escolher qual dos alunos se quer adicionar os pontos;
-* **11.5)** Clicar no botão "Submeter"; no caso de serem atribuídos com sucesso, os pontos são adicionados à tabela de classificações.
+* **11.1)** Efectuar os passos 6.1 a 6.2 ou 7.1 a 7.2;
+* **11.2)** Clicar num aluno; é apresentado uma série de opções;
+* **11.3)** Clicar no botão "Add Points";
+* **11.4)** Introduzir o número de pontos que se quer atribuir ao aluno;
+* **11.5)** Clicar no botão "Add"; no caso de serem atribuídos com sucesso, os pontos são adicionados à tabela de classificações.
 
 **US12 -** Como utilizador registado como professor e sessão iniciada, quero poder criar conjuntos de exercícios.
 * **12.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
