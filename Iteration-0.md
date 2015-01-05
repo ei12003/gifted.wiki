@@ -86,10 +86,7 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **9.4)** Clicar no botão "Add Student"; é apresentada uma mensagem de confirmação ou falha da adição do aluno à turma.
 
 **US10 -** Como utilizador registado como professor e sessão iniciada, quero poder adicionar exercícios à turma.
-* **10.1)** Clicar no botão "Exercises"; é aberta uma nova página que apresenta a página dos exercícios;
-* **10.2)** Clicar na sigla ou nome de um dos conjuntos de exercícios e é aberta uma página flutuante; se nenhum conjunto de exercícios existir seguir a US12.
-* **10.3)** Clicar no botão "Create Exercise"; é apresentado um formulário para preencher: _Question_, _Option 1, Option 2, Option 3, Option 4_, e qual a opção correcta.
-* **10.4)** Clicar no botão "Create"; é apresentada uma mensagem de confirmação ou falha da adição dos exercícios.
+
 
 **US11 -** Como utilizador registado como professor e sessão iniciada, quero poder dar pontos a um aluno.
 * **11.1)** Efectuar os passos 6.1 a 6.2 ou 7.1 a 7.2;
@@ -158,38 +155,42 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **23.3)** Escolher aluno para remover da turma da lista de alunos dada;
 * **23.4)** Clicar no botão "Kick Student"; são apresentadas opções para confirmar a ação. Se confirmada, é apresentada uma mensagem de confirmação ou falha da remoção do aluno da turma.
 
-**US24 -** Como utilizador registado como professor e sessão iniciada, quero poder ver as minhas turmas.
+**US24 -** Como utilizador registado como professor e sessão iniciada, quero ver os alunos de uma das minhas turmas.
 * **24.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor.
-
-**US25 -** Como utilizador registado como professor e sessão iniciada, quero ver os alunos de uma das minhas turmas.
-* **25.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor.
-* **25.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma.
+* **24.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma.
 
 **US26 -** Como utilizador registado como professor e sessão iniciada, quero poder criar um exercício.
-* **26.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
-* **26.2)** Clicar no botão "Criar Exercício"; é aberta uma nova página para a criação de um exercício;
-* **26.3)** Preencher os campos pedidos e clicar no botão "Submeter"; é apresentada uma mensagem de confirmação ou falha da criação do exercício.
+* **26.1)** Clicar no botão "Exercises"; é aberta uma nova página que apresenta a página dos exercícios;
+* **26.2)** Clicar na sigla ou nome de um dos conjuntos de exercícios e é aberta uma página flutuante; se nenhum conjunto de exercícios existir seguir a US12.
+* **26.3)** Clicar no botão "Create Exercise"; é apresentado um formulário para preencher: _Question_, _Option 1, Option 2, Option 3, Option 4_, e qual a opção correcta.
+* **26.4)** Clicar no botão "Create"; é apresentada uma mensagem de confirmação ou falha da criação do exercício.
 
 **US27 -** Como utilizador registado como professor e sessão iniciada, quero poder editar um exercício.
-* **27.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
-* **27.2)** Escolher o exercício que quer editar da lista de exercícios;
-* **27.3)** Clicar no botão "Editar Exercício"; é aberta uma nova página para a edição de um exercício; só é possível editar um exercício de cada vez; no caso de o utilizador tentar editar mais do que um exercício de cada vez, é mostrada uma mensagem de erro;
-* **27.4)** Editar os campos pedidos e clicar no botão "Guardar"; é apresentada uma mensagem de confirmação ou falha da edição do exercício.
+* **27.1)** Seguir os passos 26.1 e 26.2.
+* **27.2)** Clicar no nome do exercício que se pretende editar e é aberta uma página flutuante com as opções.
+* **27.3)** Clicar no botão "Edit"; é apresentado um formulário para modificar: _Question_, _Option 1, Option 2, Option 3, Option 4_, e qual a opção correcta.
+* **27.4)** Clicar no botão "Save"; o exercício é actualizado.
 
 **US28 -** Como utilizador registado como professor e sessão iniciada, quero poder apagar um exercício.
-* **28.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
-* **28.2)** Escolher o(s) exercício(s) que quer apagar da lista de exercícios;
-* **28.3)** Clicar no botão "Apagar"; é apresentada uma mensagem de confirmação ou falha da eliminação do(s) exercício(s).
+* **28.1)** Seguir os passos 26.1 e 26.2.
+* **27.2)** Clicar no nome do exercício que se pretende apagar e é aberta uma página flutuante com as opções.
+* **28.3)** Clicar no botão "Delete"; são apresentadas opções para confirmar a ação, se confirmada o exercício é apagado.
 
 **US29 -** Como utilizador registado como professor e sessão iniciada, quero poder ver os conjuntos de exercícios.
-* **29.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
-* **29.2)** Clicar no botão "Ver Conjuntos de Exercícios"; é apresentada uma página com o conjunto de exercícios existente.
+* **29.1)** Clicar no botão "Exercices"; é aberta uma nova página que apresenta os conjuntos de exercícios associados ao professor.;
 
 **US30 -** Como utilizador registado como professor e sessão iniciada, quero poder eliminar conjuntos de exercícios.
-* **12.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
-* **12.3)** Clicar no botão "Ver Conjuntos de Exercícios";  é apresentada uma página com o conjunto de exercícios existente;
-* **28.2)** Escolher o(s) conjunto(s) de exercícios que se quer apagar da lista de conjuntos de exercícios;
-* **12.4)** Clicar no botão "Apagar"; é apresentada uma mensagem de confirmação ou falha da eliminação do(s) conjunto(s) de exercícios.
+* **30.1)** Seguir os passos 26.1 e 26.2
+* **30.2)** Clicar no botão "Delete Set"; são apresentadas opções para confirmar a ação, se confirmada o conjunto é apagado.
+
+**US31 -** Como utilizador registado como aluno e sessão iniciada, quero poder sair de uma turma.
+* **31.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do utilizador.
+* **31.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma e outras opções.
+* **31.3)** Clicar no botão "Leave CLass"; são apresentadas opções para confirmar a ação, se confirmada a turma é abandonada.
+
+## Website
+
+* [Gifted](http://gifted.zz.mu/)
 
 ## Protótipo de Interface de Utilizador
 
