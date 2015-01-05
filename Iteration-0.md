@@ -99,28 +99,30 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **11.5)** Clicar no botão "Add"; no caso de serem atribuídos com sucesso, os pontos são adicionados à tabela de classificações.
 
 **US12 -** Como utilizador registado como professor e sessão iniciada, quero poder criar conjuntos de exercícios.
-* **12.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
-* **12.2)** Escolher os exercícios que quer adicionar ao conjunto de exercícios;
-* **12.3)** Clicar no botão "Criar Conjunto de Exercícios"; é apresentado um campo para inserir o nome do conjunto de exercícios;
-* **12.4)** Introduzir o nome do conjunto e clicar no botão "Submeter"; é apresentada uma mensagem de confirmação ou falha da criação do conjunto de exercícios.
+* **12.1)** Clicar no botão "Exercises"; é aberta uma nova página com o conjunto de exercícios associados à conta;
+* **12.3)** Clicar no botão "Create Exercise Set"; é apresentado um campo para inserir o nome do conjunto de exercícios;
+* **12.4)** Introduzir o nome do conjunto e clicar no botão "OK"; é apresentada uma mensagem de confirmação ou falha da criação do conjunto de exercícios.
 
-**US13 -** Como utilizador registado como aluno e com sessão iniciada, quero poder visualizar o meu perfil.
+**US13 -** Como utilizador registado e com sessão iniciada, quero poder visualizar o meu perfil.
 * **13.1)** Clicar no seu nome ou avatar; é aberto um dropdown com um botão "Edit Profile". Clicar e será redirecionado para a página de perfil.
 
-**US14 -** Como aluno, quero poder visualizar o perfil de outro aluno.
-* **14.1)** Clicar no nome ou avatar de um aluno; é aberta uma nova página que apresenta o perfil desse aluno.
+**US14 -** Como utilizador registado como aluno e sessão iniciada, quero poder visualizar o perfil de outro aluno.
+* **14.1)** Seguir os passos 6.1 e 6.2.
+* **14.2)** Clicar no aluno que se pretende observar o perfil; são apresentadas diversas opções.
+* **14.3)** Clicar no botão "View Profile"; é aberta a página do perfil do aluno que se clicou.
 
-**US15 -** Como aluno, quero poder visualizar o histórico de eventos da minha turma.
-* **15.1)** Clicar no nome ou avatar de um aluno; é aberta uma nova página que apresenta o perfil desse aluno; o histórico de eventos do aluno encontra-se no seu perfil.
+**US15 -** Como utilizador registado como aluno e sessão iniciada, quero poder visualizar o histórico de eventos da minha turma.
+* **15.1)** Seguir os passos 6.1 e 6.2.
+* **15.2)** Clicar no botão "Events".
 
-**US16 -** Como aluno, quero poder resolver exercícios individualmente.
-* **16.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
-* **16.2)** Escolher os exercícios que quer resolver da lista de exercícios;
-* **16.3)** Clicar no botão "Adicionar Exercícios";
-* **16.4)** Escolher a opção "Resolução Individual";
-* **16.5)** Clicar em "Resolver"; é aberta uma nova página para a resolução dos exercícios escolhidos.
+**US16 -** Como utilizador registado como aluno e sessão iniciada, quero poder resolver exercícios.
+* **16.1)** Seguir os passos 6.1 e 6.2 consoante a turma em que se pretende resolver exercícios.
+* **16.2)** Clicar no botão "Exercises"; são apresentados os exercícios relativos à turma.
+* **16.3)** Clicar no nome de conjunto de exercícios pretendido; é-se redirecionado para a página do conjunto.
+* **16.4)** Clicar no nome do conjunto; é aberta uma página flutuante com a lista de exercícios do conjunto.
+* **16.5)** Depois de resolver cada exercício clicar no botão "Submit"; a página é actualizada e mostra as soluções bem como as respostas do utilizador para cada exercício do conjunto.
 
-**US17 -** Como aluno, quero poder desafiar outros alunos para duelos de exercícios.
+**US17 -** Como utilizador registado como aluno e sessão iniciada, quero poder desafiar outros alunos para duelos de exercícios.
 * **17.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
 * **17.2)** Escolher os exercícios que quer resolver da lista de exercícios;
 * **17.3)** Clicar no botão "Adicionar Exercícios";
@@ -128,34 +130,33 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **17.5)** Escolher qual o aluno que se quer desafiar para fazer os exercícios;
 * **17.6)** Clicar em "Resolver"; é aberta uma nova página para a resolução dos exercícios escolhidos.
 
-**US18 -** Como aluno, quero poder visualizar o meu inventário.
-* **18.1)** Clicar no nome ou avatar do aluno para ir para o seu perfil; é aberta uma nova página que apresenta o perfil do aluno;
-* **18.2)** Na página de perfil do aluno, clicar no botão "Inventário"; é aberta uma nova página que apresenta o inventário do aluno.
+**US18 -** Como utilizador registado como aluno e sessão iniciada, quero poder visualizar o meu inventário.
+* **18.1)** Clicar no botão "Inventory"; é apresentado a lista de items do utilizador bem como o avatar.
 
-**US19 -** Como aluno, quero poder customizar o meu avatar com itens comprados na loja.
-* **19.1)** Clicar no nome ou avatar do aluno para ir para o seu perfil; é aberta uma nova página que apresenta o perfil do aluno;
-* **19.2)** Clicar no botão "Editar Avatar"; é aberta uma nova página onde o aluno pode adicionar ou remover items ao seu avatar; é apresentada uma mensagem de confirmação ou falha da edição do avatar.
+**US19 -** Como utilizador registado como aluno e sessão iniciada e com items comprados, quero poder customizar o meu avatar com itens comprados na loja.
+* **19.1)** Seguir o passo 18.1.
+* **19.2)** Por cada categoria (_Skin Color, Shirts, Eye Color_) escolher o item que se pretende que o avatar use.
+* **19.3)** Clicar no botão "Change"; é actualizada a página com o avatar modificado.
 
-**US20 -** Como aluno, quero poder oferecer presentes a outros alunos.
-* **20.1)** Clicar no botão "Loja"; é aberta uma nova página que apresenta a loja virtual onde se podem comprar ou oferecer items.
-* **20.2)** Clicar num dos items disponíveis; é aberta uma página flutuante com a descrição do item e a opção disponível;
-* **20.3)** Se o item escolhido for um item especial, escolher qual o aluno a que se vai oferecer o item;
-* **20.4)** Clicar no botão "Comprar" para finalizar a compra e oferta do item ao aluno escolhido; é apresentada uma mensagem de confirmação ou falha da oferta do item.
+**US20 -** Como utilizador registado como aluno e sessão iniciada, quero poder oferecer presentes a outros alunos.
+* **20.1)** Clicar no botão "Store"; é aberta uma nova página que apresenta a loja virtual onde se podem comprar ou oferecer items.
+* **20.2)** Clicar no nome de um dos items disponíveis; é aberta uma página flutuante com os botões "Buy" e "Offer".
+* **20.3)** Clicar no botão "Offer"; é apresentada uma caixa de texto para submeter o username do aluno a quem se pretende oferecer o item.
+* **20.4)** É apresentada uma mensagem de confirmação ou falha da oferta do item.
 
-**US21 -** Como aluno, quero poder comprar itens na loja utilizando os meus pontos virtuais.
-* **21.1)** Clicar no botão "Loja"; é aberta uma nova página que apresenta a loja virtual onde se podem comprar ou oferecer items.
-* **21.2)** Clicar num dos items disponíveis; é aberta uma página flutuante com a descrição do item e a opção disponível;
-* **21.3)** Se o item escolhido não for um item especial, é apenas possível comprá-lo para si próprio;
-* **21.4)** Clicar no botão "Comprar" para efectuar a compra do item; é apresentada uma mensagem de confirmação ou falha da compra do item.
+**US21 -** Como utilizador registado como aluno e sessão iniciada, quero poder comprar itens na loja utilizando os meus pontos virtuais.
+* **21.1)** Seguir os passos 20.1 e 20.2
+* **21.2)** Clicar no botão "Buy"; é apresentada uma mensagem de confirmação ou falha da compra do item.
 
-**US22 -** Como aluno, quero poder visualizar o histórico dos meus eventos.
-* **22.1)** Clicar no nome ou avatar do aluno para ir para o seu perfil; é aberta uma nova página que apresenta o perfil do aluno, onde se encontra o seu histório de eventos.
+**US22 -** Como utilizador registado como aluno e sessão iniciada, quero poder visualizar o histórico dos meus eventos.
+* **22.1)** Seguir o passo 13.1.
+* **22.2)** No fundo da página é apresentado a lista de eventos do aluno.
 
 **US23 -** Como utilizador registado como professor e sessão iniciada, quero poder remover um aluno de uma turma minha.
 * **23.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
 * **23.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma.
 * **23.3)** Escolher aluno para remover da turma da lista de alunos dada;
-* **23.4)** Clicar no botão "Remover Aluno"; é apresentada uma mensagem de confirmação ou falha da remoção do aluno da turma.
+* **23.4)** Clicar no botão "Kick Student"; são apresentadas opções para confirmar a ação. Se confirmada, é apresentada uma mensagem de confirmação ou falha da remoção do aluno da turma.
 
 **US24 -** Como utilizador registado como professor e sessão iniciada, quero poder ver as minhas turmas.
 * **24.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor.
