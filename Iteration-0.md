@@ -88,11 +88,10 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 * **9.4)** Clicar no botão "Add Student"; é apresentada uma mensagem de confirmação ou falha da adição do aluno à turma.
 
 **US10 -** Como utilizador registado como professor e sessão iniciada, quero poder adicionar exercícios à turma.
-* **10.1)** Clicar no botão "Exercícios"; é aberta uma nova página que apresenta a página dos exercícios;
-* **10.2)** Escolher os exercícios que quer adicionar à turma da lista de exercícios;
-* **10.3)** Clicar no botão "Adicionar a Turma"; é apresentada uma lista de turmas para a escolha de uma;
-* **10.4)** Escolher turma para adicionar exercícios da lista de turmas dada;
-* **10.5)** Clicar no botão "Submeter"; é apresentada uma mensagem de confirmação ou falha da adição dos exercícios.
+* **10.1)** Clicar no botão "Exercises"; é aberta uma nova página que apresenta a página dos exercícios;
+* **10.2)** Clicar na sigla ou nome de um dos conjuntos de exercícios e é aberta uma página flutuante; se nenhum conjunto de exercícios existir seguir a US12.
+* **10.3)** Clicar no botão "Create Exercise"; é apresentado um formulário para preencher: _Question_, _Option 1, Option 2, Option 3, Option 4_, e qual a opção correcta.
+* **10.4)** Clicar no botão "Create"; é apresentada uma mensagem de confirmação ou falha da adição dos exercícios.
 
 **US11 -** Como utilizador registado como professor e sessão iniciada, quero poder dar pontos a um aluno.
 * **11.1)** Efectuar os passos 6.1 a 6.3 ou 7.1 a 7.2;
