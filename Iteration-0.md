@@ -44,9 +44,10 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 #### Testes de Aceitação
 
 **US01 -** Como visitante, quero poder registar-me.
+* **1.2)** Clicar no botão "Log in";
 * **1.1)** Clicar no botão "Registar"; é apresentado um formulário de registo;
-* **1.2)** Preencher o formulário de registo com os campos pedidos (username, nome, data de nascimento, sexo, email, password, confirmação de password);
-* **1.3)** Clicar no botão "Submeter"; se o username ou email inseridos já estiverem a ser utilizados ou a confirmação de password for inserida erradamente, é apresentada uma mensagem com essa indicação, e volta-se ao passo 1.2; no caso de o registo ser efectuado com sucesso é apresentada uma mensagem com essa indicação.
+* **1.2)** Preencher o formulário de registo com os campos pedidos (Type: _Student_ ou _Teacher_, _First name, Last name, Birthday, Gender: Male or Female, Email, Username, Password, Confirm Password.)_
+* **1.3)** Clicar no botão "Register"; se algum dos campos for introduzido de forma errada é apresentada uma mensagem com essa indicação, e volta-se ao passo 1.2; no caso de o registo ser efectuado com sucesso é redirecionado para a página inicial já com a sessão activa.
 
 **US02 -** Como visitante pré-registado, quero poder entrar em sessão.
 * **2.1)** Clicar no botão "Log In"; é apresentado um formulário de início de sessão;
