@@ -63,16 +63,18 @@ Existe também um histórico de eventos, que permite visualizar que blocos de ex
 
 **US05 -** Como utilizador registado como professor e sessão iniciada, quero poder apagar uma das minhas turmas.
 * **5.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
-* **5.2)** Clicar na _tab_ da turma que se pretende apagar; é aberto com diversas opções, uma delas "Delete Class"
+* **5.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma e outras opções;
 * **5.3)** Clicar no botão "Delete Class"; a turma é eliminada da lista de turmas se for eliminada com sucesso.
 
-**US06 -** Como utilizador, quero poder visualizar a tabela classificativa dos alunos de uma turma.
+**US06 -** Como utilizador registado como aluno e sessão iniciada, quero poder visualizar a tabela classificativa dos alunos de uma turma.
 * **6.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
 * **6.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma;
 * **6.3)** Clicar no botão "Tabela de Classificações"; é apresentada a tabela de classificações da turma.
 
-**US07 -** Como utilizador registado Como utilizador registado como professor e sessão iniciada e sessão iniciada, quero poder visualizar a tabela de pontuações das minhas turmas.
-* **7.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor, um conjunto de opções: 'Create Class','Delete Class','Add Student'; e as pontuações respectivas;
+**US07 -** Como utilizador registado como professor e sessão iniciada, quero poder visualizar a tabela classificativa dos alunos de uma turma.
+* **7.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
+* **7.2)** Clicar na sigla ou nome de uma das turmas; é aberta uma página flutuante com a lista de alunos dessa turma;
+* **7.3)** Clicar no botão "Tabela de Classificações"; é apresentada a tabela de classificações da turma.
 
 **US08 -** Como utilizador registado como professor e sessão iniciada, quero poder criar uma turma.
 * **8.1)** Clicar no botão "Classes"; é aberta uma nova página que apresenta a lista de turmas do professor e um conjunto de opções;
