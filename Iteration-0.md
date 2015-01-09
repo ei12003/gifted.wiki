@@ -8,10 +8,8 @@ O _GiftEd_ nasceu do desejo de criar uma plataforma educativa que estendesse mec
 | ----------------- |:---------------:| ----------------------- | ------------- |
 | Diogo Almeida     | 201004211       | ei12003@fe.up.pt        | Scrum Master  |
 | José Ferreira     | 200702566       | josemcf89@gmail.com     | N/D           |
-| Maria João Araújo | 200900688       | ei09034@fe.up.pt        | N/D           |
 | Pedro Fernandes   | 200903025       | ei11008@fe.up.pt        | N/D           |
 | Rui Carvalho      | 201106874       | ruievcarvalho@gmail.com | N/D           |
-| Vasco Conde       | 201402675       | vc@vascoconde.com       | Product Owner |
 
 ## Mecânicas de Jogo aplicadas à Educação
 
